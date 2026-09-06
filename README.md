@@ -13,12 +13,12 @@
 &nbsp;
 
 * 😄 Pronouns: ac/dc 
-* ⚡ Fun fact: I dont hane a girlfriend...
+* ⚡ Fun fact: idgaf
 
 ## 🛡️ My skills:
 - 💻 I'm beggining software developer
 - 💻 I know JavaScript, Python, Lua, Java
 
 ## 💭 About me:
-I'm 16yo polish boy who's trying to change the gaming world. I have a lot of ideas but i dont know how can i realize them.
-I have good music taste 🎵 and i tried to make a music. [Here is the one](https://www.youtube.com/watch?v=ufdv1XvS8cM&ab_channel=MłodyCzosnek)
+I'm 18yo polish boy who's trying to survive. I have a lot of ideas but i dont know how can i realize them.
+I have good music taste 🎵 and i tried to make a music. [Spotify](https://open.spotify.com/artist/7vK2Z4jHXNoXbPTDOgfiO0?si=ney3gO_fS_Od8cMtXXVdOw)
