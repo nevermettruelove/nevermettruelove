@@ -20,5 +20,4 @@
 - 💻 I know JavaScript, Python, Lua, Java
 
 ## 💭 About me:
-I'm 18yo polish boy who's trying to survive. I have a lot of ideas but i dont know how can i realize them.
-I have good music taste 🎵 and i tried to make a music. [Spotify](https://open.spotify.com/artist/7vK2Z4jHXNoXbPTDOgfiO0?si=ney3gO_fS_Od8cMtXXVdOw)
+I'm Tarnów's Emperor [Spotify](https://open.spotify.com/artist/7vK2Z4jHXNoXbPTDOgfiO0?si=ney3gO_fS_Od8cMtXXVdOw)
