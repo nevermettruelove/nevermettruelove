@@ -4,8 +4,8 @@
 > I'd love to introduce myself in this `README.md` file ;)
 
 ## 🌷 So let's get started:
-- 🔭 I’m currently working on Minecraft mod called Cwel Mod
-- 🌱 I’m currently learning how to get more rizz
+- 🔭 I’m currently working on nothing
+- 🌱 I’m not learning
 - 💬 Ask me about everything i'll asnwer as good as i can
 - 📫 How to reach me:
   - Discord: monkeur_ 
